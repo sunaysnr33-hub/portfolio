@@ -119,13 +119,38 @@ export type ProjectItem = {
   linkLabel?: string;
   bullets: string[];
   tech: string[];
-  type: "exoplanet" | "fraud" | "password";
+  type: "healthconnect" | "exoplanet" | "fraud";
 };
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "ai-anveshana",
+    id: "healthconnect",
     number: "01",
+    title: "HealthConnect – AI-Powered Healthcare Assistant",
+    subtitle: "Multimodal AI Healthcare Platform • Post-Discharge Monitoring",
+    accent: "#FF90E8",
+    badge: "SPOTLIGHT",
+    bullets: [
+      "Designed a multimodal AI-powered healthcare platform for post-discharge patient monitoring, integrating conversational symptom assessment, medical image analysis, and IoT-based vital monitoring.",
+      "Proposed an LLM-powered RAG pipeline for context-aware symptom triage and personalized healthcare guidance using clinical knowledge sources.",
+      "Designed a predictive health-monitoring architecture leveraging LSTM-based time-series forecasting to identify potential health risks from continuous vital-sign data.",
+      "Architected an integrated emergency-response workflow connecting patient alerts, hospital dashboards, ambulance dispatch, and nearby pharmacy services.",
+    ],
+    tech: [
+      "React.js",
+      "Python",
+      "FastAPI",
+      "LLMs",
+      "RAG",
+      "Computer Vision",
+      "IoT",
+      "MQTT",
+    ],
+    type: "healthconnect",
+  },
+  {
+    id: "ai-anveshana",
+    number: "02",
     title: "AI Anveshana – Exoplanet AI Platform",
     subtitle: "NASA Space Apps Global Nominee • Full-Stack AI & 3D",
     accent: "#A3E635",
@@ -149,7 +174,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "fraud-detection",
-    number: "02",
+    number: "03",
     title: "AI-Based Fraud Detection System",
     subtitle: "Machine Learning • Classification Pipeline",
     accent: "#FF8A5B",
@@ -161,21 +186,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ["Python", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Git"],
     type: "fraud",
-  },
-  {
-    id: "password-checker",
-    number: "03",
-    title: "Password Strength Checker",
-    subtitle: "Cybersecurity Tool • Real-Time GUI",
-    accent: "#69D2E7",
-    badge: "SECURITY",
-    bullets: [
-      "Developed a Python application to evaluate password strength using Regex.",
-      "Implemented real-time validation with a graphical user interface using Tkinter.",
-      "Checks complexity patterns to promote stronger, more resilient password practices.",
-    ],
-    tech: ["Python", "Regex", "Tkinter", "Git"],
-    type: "password",
   },
 ];
 

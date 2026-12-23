@@ -8,13 +8,12 @@ import {
   Mail,
   MapPin,
   Phone,
-  ShieldCheck,
   Sparkles,
   Terminal,
-  User,
 } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa6";
 import { PROFILE, STATS } from "@/data/portfolio";
+import sunayPhoto from "@/data/sunay.jpeg";
 
 export function HeroSection() {
   const [copiedEmail, setCopiedEmail] = useState(false);
@@ -131,7 +130,7 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Neobrutalist Browser-Frame Photo Placeholder */}
+          {/* Right Column: Neobrutalist Browser-Frame Photo */}
           <div className="relative mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
             {/* Floating Decorative Sticker Top-Left */}
             <div
@@ -151,71 +150,15 @@ export function HeroSection() {
                   <span className="h-3.5 w-3.5 border-2 border-black bg-white" />
                   <span className="h-3.5 w-3.5 border-2 border-black bg-[#A3E635]" />
                 </div>
-                <span className="border-2 border-black bg-white px-2.5 py-0.5 font-mono text-[11px] font-bold">
-                  sunay_profile.png
-                </span>
                 <Sparkles className="h-4 w-4" strokeWidth={2.5} />
               </div>
 
-              {/*
-                PHOTO PLACEHOLDER
-                To add your real photo:
-                1. Save your image to: public/profile.jpg
-                2. Replace the placeholder div below with:
-                   <img
-                     src="/profile.jpg"
-                     alt="Sunay N"
-                     className="h-full w-full object-cover object-top"
-                   />
-              */}
-              <div className="relative flex aspect-[4/4.2] w-full flex-col items-center justify-center overflow-hidden bg-[#C4B5FD] p-6">
-                {/* Geometric Retro Background Shapes */}
-                <div className="absolute top-6 right-6 h-16 w-16 rotate-12 border-[3px] border-black bg-[#FFDB58]" />
-                <div className="absolute bottom-14 left-5 h-12 w-12 rounded-full border-[3px] border-black bg-[#A3E635]" />
-                <div className="absolute top-1/2 left-6 h-5 w-5 border-2 border-black bg-[#FF90E8] rotate-45" />
-
-                {/* Subtle Dot Matrix Overlay */}
-                <div
-                  className="pointer-events-none absolute inset-0 opacity-20"
-                  style={{
-                    backgroundImage:
-                      "radial-gradient(#000 1.5px, transparent 1.5px)",
-                    backgroundSize: "16px 16px",
-                  }}
+              <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#C4B5FD]">
+                <img
+                  src={sunayPhoto.src}
+                  alt={PROFILE.name}
+                  className="h-full w-full object-cover object-top"
                 />
-
-                {/* Dashed Dropzone Avatar Placeholder */}
-                <div className="relative z-10 flex h-full w-full flex-col items-center justify-center border-[3px] border-dashed border-black bg-[#FFFDF5]/90 p-5 text-center">
-                  <div className="neo-box mb-4 flex h-28 w-28 items-center justify-center rounded-full bg-[#69D2E7] sm:h-32 sm:w-32">
-                    <User className="h-16 w-16 text-black" strokeWidth={2.2} />
-                  </div>
-
-                  <p className="font-mono text-xs font-black uppercase tracking-widest text-black/70">
-                    [ PHOTO PLACEHOLDER ]
-                  </p>
-                  <p className="mt-1.5 text-xl font-black uppercase tracking-tight">
-                    Your Portrait Here
-                  </p>
-                  <span className="mt-3 border-2 border-black bg-[#FFDB58] px-2.5 py-1 font-mono text-[11px] font-bold">
-                    Drop file at /public/profile.jpg
-                  </span>
-                </div>
-              </div>
-
-              {/* Bottom Caption Bar */}
-              <div className="flex items-center justify-between border-t-[3px] border-black bg-white px-4 py-3">
-                <div>
-                  <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-black/60">
-                    Identity Card
-                  </p>
-                  <p className="text-sm font-black uppercase">
-                    {PROFILE.name} &mdash; B.Tech &apos;27
-                  </p>
-                </div>
-                <span className="flex items-center gap-1 border-2 border-black bg-[#A3E635] px-2 py-1 font-mono text-[11px] font-black">
-                  <ShieldCheck className="h-3.5 w-3.5" strokeWidth={2.75} />
-                  VERIFIED
-                </span>
               </div>
             </div>
 

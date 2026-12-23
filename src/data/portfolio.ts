@@ -20,7 +20,7 @@ export const PROFILE = {
   role: "Software Developer",
   tagline: "Building full-stack software & secure, reliable systems.",
   location: "Bangalore, India",
-  availability: "SOFTWARE DEVELOPER @ SANSERA",
+  availability: "SOFTWARE DEVELOPER",
   summary:
     "Proactive final-year B.Tech Computer Science student specializing in Cybersecurity. Strong foundation in full-stack development, computer networks, operating systems, and security principles—driven by analytical problem-solving and building scalable, real-world systems.",
   phone: "+91-9880208384",
@@ -32,7 +32,7 @@ export const PROFILE = {
 };
 
 export const STATS = [
-  { label: "Current Role", value: "AUG 2026", sub: "Software Dev @ Sansera", color: "#A3E635" },
+  { label: "Current Role", value: "AUG 2026", sub: "Software Developer", color: "#A3E635" },
   { label: "Degree", value: "2027", sub: "B.Tech CSE (Cyber Sec)", color: "#69D2E7" },
   { label: "PUC Score", value: "92.3%", sub: "Narayana PU College", color: "#FFDB58" },
   { label: "Certifications", value: "03", sub: "SQL • AWS • Python", color: "#FF90E8" },
@@ -108,10 +108,48 @@ export const EXPERIENCE = [
   },
 ];
 
-export const PROJECTS = [
+export type ProjectItem = {
+  id: string;
+  number: string;
+  title: string;
+  subtitle: string;
+  accent: string;
+  badge: string;
+  link?: string;
+  linkLabel?: string;
+  bullets: string[];
+  tech: string[];
+  type: "exoplanet" | "fraud" | "password";
+};
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: "ai-anveshana",
+    number: "01",
+    title: "AI Anveshana – Exoplanet AI Platform",
+    subtitle: "NASA Space Apps Global Nominee • Full-Stack AI & 3D",
+    accent: "#A3E635",
+    badge: "NASA NOMINEE",
+    link: "https://ai-anveshana.vercel.app",
+    linkLabel: "ai-anveshana.vercel.app",
+    bullets: [
+      "Built a Next.js App Router application with REST APIs serving 14,000+ exoplanet records (Kepler, K2, TESS), with a Gemini-powered scientific assistant using structured JSON responses.",
+      "Optimized Three.js rendering using GPU instancing, reducing visualization load time from 10 seconds to approximately 200 milliseconds at a smooth 60 FPS.",
+    ],
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Gemini API",
+      "PostgreSQL",
+      "Flask",
+      "XGBoost",
+      "Three.js",
+    ],
+    type: "exoplanet",
+  },
   {
     id: "fraud-detection",
-    number: "01",
+    number: "02",
     title: "AI-Based Fraud Detection System",
     subtitle: "Machine Learning • Classification Pipeline",
     accent: "#FF8A5B",
@@ -122,11 +160,11 @@ export const PROJECTS = [
       "Structured a reproducible workflow with Python scientific libraries and Git version control.",
     ],
     tech: ["Python", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Git"],
-    type: "fraud" as const,
+    type: "fraud",
   },
   {
     id: "password-checker",
-    number: "02",
+    number: "03",
     title: "Password Strength Checker",
     subtitle: "Cybersecurity Tool • Real-Time GUI",
     accent: "#69D2E7",
@@ -137,7 +175,7 @@ export const PROJECTS = [
       "Checks complexity patterns to promote stronger, more resilient password practices.",
     ],
     tech: ["Python", "Regex", "Tkinter", "Git"],
-    type: "password" as const,
+    type: "password",
   },
 ];
 
